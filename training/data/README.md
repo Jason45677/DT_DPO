@@ -2,7 +2,7 @@
 
 | File | Paper section | Description |
 |---|---|---|
-| `bpo_math_preference_28k.json` | 4.1.3.1 BPO Dataset | ~28K math preference pairs built from [Open-Reasoner-Zero/orz_math_57k_collection](https://huggingface.co/datasets/Open-Reasoner-Zero/orz_math_57k_collection) (MIT) with Qwen2.5-Math-7B-Base (8 samples per prompt; correct vs. incorrect answers). |
+| `bpo_math_preference_28k.json` | 4.1.3.1 BPO Dataset | ~28K math preference pairs built from [Open-Reasoner-Zero/orz_math_57k_collection](https://huggingface.co/datasets/Open-Reasoner-Zero/orz_math_57k_collection) (MIT) with Qwen2.5-Math-7B-Base (up to 8 samples per prompt; correct vs. incorrect answers). |
 | `ultrafeedback_data_cleaned.json` | 4.1.3.2 Cal-DPO Dataset | UltraFeedback Binarized preference pairs derived from [openbmb/UltraFeedback](https://huggingface.co/datasets/openbmb/UltraFeedback) (MIT). |
 | `tourism_dataset.json` | 4.2.7 Traditional Chinese Tourism Question Answering | Compiled by the authors. |
 
