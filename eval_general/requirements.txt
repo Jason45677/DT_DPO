@@ -1,0 +1,7 @@
+# Python 3.12, CUDA 12.8. Install PyTorch first:
+#   pip install torch==2.7.1 torchvision==0.22.1 torchaudio==2.7.1 --index-url https://download.pytorch.org/whl/cu128
+# lm-evaluation-harness pinned to the commit used in our experiments (version 0.4.9.1, MIT License).
+lm_eval[vllm,ifeval,math] @ git+https://github.com/EleutherAI/lm-evaluation-harness@7ddb2b1e4bc819292ff56f334c572d1fc77dec28
+vllm==0.10.1.1
+transformers==4.57.1
+datasets==4.4.1

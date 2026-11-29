@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.idea/
+.vscode/
+.deepeval/
+.env
+wandb/
+runs/
+merged/
+outputs/
+results/
+bad_json/
+*.jsonl
+*.summary.json
+analysis/*.tsv
+analysis/*.csv
+training/data/*.json

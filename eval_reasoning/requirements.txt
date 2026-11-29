@@ -1,0 +1,14 @@
+# Python 3.12, CUDA 12.8. Install PyTorch first:
+#   pip install torch==2.7.1 torchvision==0.22.1 torchaudio==2.7.1 --index-url https://download.pytorch.org/whl/cu128
+lighteval==0.8.1
+math-verify==0.5.2
+latex2sympy2_extended==1.0.6
+vllm==0.10.1.1
+transformers==4.56.1
+datasets==3.6.0
+fsspec==2025.3.0
+s3fs==2025.3.0
+more_itertools
+xxhash<4
+pyarrow>=15,<20
+pandas<2.3

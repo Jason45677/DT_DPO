@@ -1,0 +1,15 @@
+# Python 3.12, CUDA 12.8. Install PyTorch first:
+#   pip install torch==2.7.0 torchvision==0.22.0 torchaudio==2.7.0 --index-url https://download.pytorch.org/whl/cu128
+accelerate==1.10.1
+bitsandbytes==0.47.0
+datasets==4.0.0
+huggingface-hub==0.34.4
+peft==0.17.1
+transformers==4.56.0
+trl==0.18.0
+wandb==0.21.3
+# Data generation (build_math_preference_data.py)
+sympy==1.14.0
+vllm==0.9.2
+# flash-attn 2.7.4.post1 (install a wheel matching your torch/CUDA build):
+#   pip install flash-attn==2.7.4.post1 --no-build-isolation

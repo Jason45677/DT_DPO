@@ -1,0 +1,7 @@
+# Python 3.12
+deepeval==3.8.0
+lm-format-enforcer==0.11.3
+openai==2.15.0
+pydantic==2.12.5
+vllm==0.15.1
+sentry-sdk<3
